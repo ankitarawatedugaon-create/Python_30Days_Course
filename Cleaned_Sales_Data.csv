@@ -1,0 +1,51 @@
+Order_ID,Order_Date,Customer_Name,City,State,Product_Category,Product_Name,Quantity,Unit_Price,Discount,Payment_Mode,Sales_Channel,Total_Sales,Order_Value
+ORD1001,2024-01-01,Rohan Gupta,Bengaluru,Karnataka,Home,Air Purifier,1,8000,1000,Credit Card,Online,7000,Medium
+ORD1002,2024-01-02,Rohan Gupta,Patna,Bihar,Home,Air Purifier,2,22000,200,Credit Card,Offline,43800,High
+ORD1003,2024-01-03,Ankita Rawat,Surat,Gujarat,Home,Air Purifier,3,18000,1000,Debit Card,Offline,53000,High
+ORD1004,2024-01-04,Priya Das,Mumbai,Maharashtra,Electronics,Smart Watch,3,2500,1000,Debit Card,Offline,6500,Medium
+ORD1005,2024-01-05,Priya Das,Mumbai,Maharashtra,Electronics,Mobile Phone,5,22000,0,Credit Card,Online,110000,High
+ORD1006,2024-01-06,Priya Das,Jaipur,Rajasthan,Electronics,Tablet,1,22000,1000,Credit Card,Offline,21000,High
+ORD1007,2024-01-07,Neha Singh,Bengaluru,Karnataka,Home,Mixer,2,8000,500,Cash,Online,15500,High
+ORD1008,2024-01-08,Priya Das,Kolkata,West Bengal,Electronics,Mobile Phone,4,500,1000,Cash,Online,1000,Low
+ORD1009,2024-01-09,Sneha Roy,Chennai,Tamil Nadu,Electronics,Laptop,1,8000,1000,UPI,Offline,7000,Medium
+ORD1010,2024-01-10,Rahul Verma,Patna,Bihar,Electronics,Mobile Phone,4,1200,500,Debit Card,Online,4300,Low
+ORD1011,2024-01-11,Rahul Verma,Hyderabad,Telangana,Electronics,Mobile Phone,2,1200,2000,Credit Card,Offline,400,Low
+ORD1012,2024-01-12,Neha Singh,Delhi,Delhi,Fashion,Shoes,3,1200,500,Credit Card,Online,3100,Low
+ORD1013,2024-01-13,Ankita Rawat,Hyderabad,Telangana,Home,Mixer,5,500,200,Credit Card,Offline,2300,Low
+ORD1014,2024-01-14,Neha Singh,Chennai,Tamil Nadu,Fashion,Jeans,4,22000,1000,UPI,Online,87000,High
+ORD1015,2024-01-15,Sneha Roy,Pune,Maharashtra,Fashion,Jeans,5,65000,200,Cash,Online,324800,High
+ORD1016,2024-01-16,Vikas Jain,Pune,Maharashtra,Home,Mixer,2,500,500,UPI,Offline,500,Low
+ORD1017,2024-01-17,Sneha Roy,Patna,Bihar,Electronics,Mobile Phone,3,2500,200,Debit Card,Online,7300,Medium
+ORD1018,2024-01-18,Amit Kumar,Jaipur,Rajasthan,Home,Mixer,3,18000,500,UPI,Online,53500,High
+ORD1019,2024-01-19,Rahul Verma,Patna,Bihar,Fashion,T-Shirt,1,22000,1000,Cash,Online,21000,High
+ORD1020,2024-01-20,Ajay Sharma,Delhi,Delhi,Home,Air Purifier,1,500,500,Credit Card,Offline,0,Low
+ORD1021,2024-01-21,Rohan Gupta,Pune,Maharashtra,Home,Vacuum Cleaner,2,22000,1000,Cash,Offline,43000,High
+ORD1022,2024-01-22,Rohan Gupta,Pune,Maharashtra,Home,Air Purifier,3,2500,500,UPI,Online,7000,Medium
+ORD1023,2024-01-23,Sneha Roy,Bengaluru,Karnataka,Electronics,Mobile Phone,4,65000,500,Cash,Online,259500,High
+ORD1024,2024-01-24,Priya Das,Surat,Gujarat,Home,Mixer,2,18000,2000,Debit Card,Offline,34000,High
+ORD1025,2024-01-25,Rohan Gupta,Hyderabad,Telangana,Home,Vacuum Cleaner,3,500,0,UPI,Online,1500,Low
+ORD1026,2024-01-26,Ankita Rawat,Bengaluru,Karnataka,Home,Air Purifier,1,22000,1000,Debit Card,Offline,21000,High
+ORD1027,2024-01-27,Amit Kumar,Chennai,Tamil Nadu,Fashion,Shoes,5,18000,200,Debit Card,Offline,89800,High
+ORD1028,2024-01-28,Priya Das,Hyderabad,Telangana,Electronics,Smart Watch,2,8000,1000,Cash,Offline,15000,High
+ORD1029,2024-01-29,Priya Das,Bengaluru,Karnataka,Home,Mixer,1,500,200,Debit Card,Offline,300,Low
+ORD1030,2024-01-30,Smita Patel,Patna,Bihar,Home,Air Purifier,5,22000,200,Credit Card,Offline,109800,High
+ORD1031,2024-01-31,Rahul Verma,Mumbai,Maharashtra,Electronics,Headphones,3,2500,200,UPI,Offline,7300,Medium
+ORD1032,2024-02-01,Sneha Roy,Pune,Maharashtra,Electronics,Smart Watch,1,8000,1000,Cash,Offline,7000,Medium
+ORD1033,2024-02-02,Neha Singh,Chennai,Tamil Nadu,Electronics,Headphones,1,2500,500,Debit Card,Online,2000,Low
+ORD1034,2024-02-03,Rahul Verma,Surat,Gujarat,Fashion,Jeans,4,500,0,UPI,Offline,2000,Low
+ORD1035,2024-02-04,Ankita Rawat,Kolkata,West Bengal,Electronics,Tablet,4,500,200,Cash,Online,1800,Low
+ORD1036,2024-02-05,Sneha Roy,Chennai,Tamil Nadu,Electronics,Mobile Phone,4,22000,200,Credit Card,Offline,87800,High
+ORD1037,2024-02-06,Sneha Roy,Jaipur,Rajasthan,Home,Mixer,4,1200,500,UPI,Offline,4300,Low
+ORD1038,2024-02-07,Neha Singh,Delhi,Delhi,Home,Mixer,5,500,2000,Cash,Offline,500,Low
+ORD1039,2024-02-08,Rohan Gupta,Jaipur,Rajasthan,Home,Air Purifier,1,22000,200,Debit Card,Offline,21800,High
+ORD1040,2024-02-09,Amit Kumar,Surat,Gujarat,Fashion,T-Shirt,2,500,200,Credit Card,Offline,800,Low
+ORD1041,2024-02-10,Amit Kumar,Jaipur,Rajasthan,Electronics,Tablet,5,2500,500,Cash,Offline,12000,High
+ORD1042,2024-02-11,Rahul Verma,Hyderabad,Telangana,Home,Air Purifier,1,1200,200,Debit Card,Offline,1000,Low
+ORD1043,2024-02-12,Ajay Sharma,Chennai,Tamil Nadu,Electronics,Laptop,1,65000,200,Debit Card,Online,64800,High
+ORD1044,2024-02-13,Sneha Roy,Patna,Bihar,Home,Vacuum Cleaner,3,500,2000,Debit Card,Offline,-500,Low
+ORD1045,2024-02-14,Ajay Sharma,Patna,Bihar,Fashion,Jeans,3,22000,500,Cash,Offline,65500,High
+ORD1046,2024-02-15,Neha Singh,Chennai,Tamil Nadu,Electronics,Laptop,3,1200,500,Credit Card,Offline,3100,Low
+ORD1047,2024-02-16,Rohan Gupta,Hyderabad,Telangana,Fashion,Shoes,2,65000,500,UPI,Offline,129500,High
+ORD1048,2024-02-17,Priya Das,Jaipur,Rajasthan,Electronics,Smart Watch,4,500,500,Cash,Online,1500,Low
+ORD1049,2024-02-18,Vikas Jain,Delhi,Delhi,Fashion,Shoes,1,500,500,UPI,Online,0,Low
+ORD1050,2024-02-19,Sneha Roy,Pune,Maharashtra,Electronics,Smart Watch,4,500,1000,Debit Card,Online,1000,Low

@@ -1,0 +1,11 @@
+order_ID,order_date,Customer_Name,product,quality,price,payment_type,quantity
+1001,2026-07-01,Rahul Sharma,Laptop,Premium,65000,UPI,2
+1002,2026-07-01,Priya Singh,Smartphone,Standard,22000,Credit Card,3
+1003,2026-07-01,Amit Kumar,Headphones,Budget,1500,Cash,1
+1004,2026-07-02,Sneha Verma,Smartwatch,Standard,8500,UPI,2
+1005,2026-07-02,Vikas Yadav,Tablet,Premium,35000,Debit Card,1
+1006,2026-07-02,Anjali Gupta,Laptop,Standard,48000,UPI,2
+1007,2026-07-03,Rohit Mishra,Bluetooth Speaker,Budget,2200,Cash,4
+1008,2026-07-03,Neha Joshi,Smartphone,Premium,78000,Credit Card,1
+1009,2026-07-03,Suresh Patel,Monitor,Standard,15500,UPI,3
+1010,2026-07-04,Kavita Reddy,Keyboard,Budget,1200,Debit Card,3
